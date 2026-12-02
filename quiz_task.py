@@ -21,13 +21,5 @@ class Quiz(AcademicTask):
 
 
 
-quiz = Quiz("Python OOP Quiz", 50, 10)
 
-quiz.get_details()
-quiz.submit_work(8)
-score = quiz.grade_work()
-
-print(f"Score: {score}")
-print(f"Is graded: {quiz.is_graded}")
-
-    
+ 

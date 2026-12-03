@@ -7,7 +7,7 @@ class StudentProfile:
     def add_points(self, points_earned):
         if points_earned < 0:
             raise ValueError("Cannot add negative points!")
-        self.__total_score += points_earned
+        self.__total_score = points_earned
 
     @property
     def get_current_score(self):
